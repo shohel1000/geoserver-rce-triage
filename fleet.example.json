@@ -1,0 +1,1 @@
+[{"host":"gis-prod","url":"https://maps.example.com/geoserver"},{"host":"gis-staging","version":"2.28.5"},{"host":"gis-local","local_dir":"/opt/geoserver"}]
